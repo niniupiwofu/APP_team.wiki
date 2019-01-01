@@ -22,5 +22,5 @@
   - -前端产品PRD XXXX
 
 ### PRD5： 前端产品逻辑性
-[见前端产品PRD](https://github.com/niniupiwofu/APP_team/blob/master/%E5%89%8D%E7%AB%AF%E4%BA%A7%E5%93%81PRD/PRD.md)
+[见前端产品PRD]()
 
