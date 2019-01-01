@@ -13,7 +13,7 @@
 
 ### PRD3：CMS产品信息设计
 1. [产品架构图](https://github.com/niniupiwofu/APP_CMS/blob/master/img/%E8%B6%A3%E5%8A%A8APP%E6%9E%B6%E6%9E%84%E5%9B%BE.png?raw=true)
-2. 角色权限图
+2. [角色权限图](https://github.com/niniupiwofu/APP_CMS/blob/master/img/%E8%B6%A3%E5%8A%A8APP%20CMS%E4%BA%A7%E5%93%81%E6%9D%83%E9%99%90%E6%9E%B6%E6%9E%84%E5%9B%BE.png?raw=true)
 
 ### PRD4： 前端产品与CMS产品交互性
 - 前端产品与CMS产品具有XX个
