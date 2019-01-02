@@ -16,10 +16,10 @@
 2. [角色权限图](https://github.com/niniupiwofu/APP_CMS/blob/master/img/%E8%B6%A3%E5%8A%A8APP%20CMS%E4%BA%A7%E5%93%81%E6%9D%83%E9%99%90%E6%9E%B6%E6%9E%84%E5%9B%BE.png?raw=true)
 
 ### PRD4： 前端产品与CMS产品交互性
-- 前端产品与CMS产品具有XX个
+- 前端产品与CMS产品具有2个
 - 交互功能逻辑见：
-  - 前端产品PRD XXXX
-  - 前端产品PRD XXXX
+  - 前端产品PRD [消息](https://niniupiwofu.github.io/APP_team/#g=1&p=%E5%8F%91%E5%B8%83)
+  - 前端产品PRD [发布](https://niniupiwofu.github.io/APP_team/#g=1&p=%E5%8F%91%E5%B8%83)
 
 ### PRD5： 前端产品逻辑性
 [见前端产品PRD](https://niniupiwofu.github.io/APP_team/)
