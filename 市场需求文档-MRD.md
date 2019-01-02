@@ -7,5 +7,5 @@
 ### MRD2 （小组）：github后台[APP_team](https://github.com/niniupiwofu/APP_team)[APP_CMS](https://github.com/niniupiwofu/APP_CMS)
 
 - 已使用issue管理团队
-- issue共
-- “提交”共
+- issue共 *15条*
+- “提交”共 *20条*
