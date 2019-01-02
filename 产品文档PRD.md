@@ -19,8 +19,8 @@
 - 前端产品与CMS产品具有XX个
 - 交互功能逻辑见：
   - 前端产品PRD XXXX
-  - -前端产品PRD XXXX
+  - 前端产品PRD XXXX
 
 ### PRD5： 前端产品逻辑性
-[见前端产品PRD]()
+[见前端产品PRD](https://niniupiwofu.github.io/APP_team/)
 
